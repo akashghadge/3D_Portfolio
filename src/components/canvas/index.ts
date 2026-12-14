@@ -1,6 +1,6 @@
-import EarthCanvas from "./Earth";
-import BallCanvas from "./Ball";
-import ComputersCanvas from "./Computers";
-import StarsCanvas from "./Stars";
+import { lazy } from "react";
 
-export { EarthCanvas, BallCanvas, ComputersCanvas, StarsCanvas };
+// three.js and the 3D models load in their own chunk, only when a canvas
+// scrolls near the screen (see atoms/InView), so text shows up first.
+export const EarthCanvas = lazy(() => import("./Earth"));
+export const StarsCanvas = lazy(() => import("./Stars"));

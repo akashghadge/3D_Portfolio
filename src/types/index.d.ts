@@ -26,6 +26,7 @@ export type TProject = {
   }[];
   image: string;
   sourceCodeLink: string;
+  liveLink?: string;
 } & Required<Pick<TCommonProps, "name">>;
 
 export type TTechnology = Required<Omit<TCommonProps, "title">>;
@@ -41,4 +42,24 @@ export type TMotion = {
   type: "tween" | "spring" | "just" | "";
   delay: number;
   duration: number;
+};
+
+export type TSkillGroup = {
+  title: string;
+  items: string[];
+};
+
+export type TCredential = {
+  title: string;
+  detail: string;
+  link?: string;
+  linkLabel?: string;
+};
+
+export type TEducation = {
+  school: string;
+  location: string;
+  degree: string;
+  date: string;
+  points: string[];
 };

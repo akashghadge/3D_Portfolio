@@ -3,7 +3,7 @@ import { Link } from "react-router-dom";
 
 import { styles } from "../../constants/styles";
 import { navLinks } from "../../constants";
-import { logo, menu, close, resume } from "../../assets";
+import { logo, menu, close } from "../../assets";
 import { config } from "../../constants/config";
 
 const Navbar = () => {
@@ -63,12 +63,12 @@ const Navbar = () => {
           }}
         >
           <img src={logo} alt="logo" className="h-9 w-9 object-contain" />
-          <p className="flex cursor-pointer text-[18px] font-bold text-white ">
+          <p className="flex cursor-pointer whitespace-nowrap text-[18px] font-bold text-white ">
             {config.html.title}
           </p>
         </Link>
 
-        <ul className="hidden list-none flex-row gap-10 sm:flex">
+        <ul className="hidden list-none flex-row gap-10 lg:flex">
           {navLinks.map((nav) => (
             <li
               key={nav.id}
@@ -78,16 +78,10 @@ const Navbar = () => {
               <a href={`#${nav.id}`}>{nav.title}</a>
             </li>
           ))}
-          <li
-            key={navLinks.length}
-            className={`cursor-pointer text-[18px] font-medium hover:text-white`}
-          >
-            <a href={resume} target="blank">RESUME</a>
-          </li>
 
         </ul>
 
-        <div className="flex flex-1 items-center justify-end sm:hidden">
+        <div className="flex flex-1 items-center justify-end lg:hidden">
           <img
             src={toggle ? close : menu}
             alt="menu"

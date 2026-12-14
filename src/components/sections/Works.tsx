@@ -16,6 +16,7 @@ const ProjectCard: React.FC<{ index: number } & TProject> = ({
   tags,
   image,
   sourceCodeLink,
+  liveLink,
 }) => {
   return (
     <motion.div variants={fadeIn("up", "spring", index * 0.5, 0.75)}>
@@ -33,9 +34,23 @@ const ProjectCard: React.FC<{ index: number } & TProject> = ({
               alt={name}
               className="h-full w-full rounded-2xl object-cover"
             />
-            <div className="card-img_hover absolute inset-0 m-3 flex justify-end">
-              <div
-                onClick={() => window.open(sourceCodeLink, "_blank")}
+            <div className="card-img_hover absolute inset-0 m-3 flex justify-end gap-2">
+              {liveLink && (
+                <a
+                  href={liveLink}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label={`${name} live demo`}
+                  className="black-gradient flex h-10 items-center justify-center rounded-full px-4 text-[13px] font-semibold text-white"
+                >
+                  Live
+                </a>
+              )}
+              <a
+                href={sourceCodeLink}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label={`${name} source code on GitHub`}
                 className="black-gradient flex h-10 w-10 cursor-pointer items-center justify-center rounded-full"
               >
                 <img
@@ -43,7 +58,7 @@ const ProjectCard: React.FC<{ index: number } & TProject> = ({
                   alt="github"
                   className="h-1/2 w-1/2 object-contain"
                 />
-              </div>
+              </a>
             </div>
           </div>
           <div className="mt-5">

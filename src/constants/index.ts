@@ -5,35 +5,37 @@ import type {
   TExperience,
   TTestimonial,
   TProject,
+  TSkillGroup,
+  TCredential,
+  TEducation,
 } from "../types";
 
 import {
-  mobile,
   backend,
-  creator,
   web,
+  aiml,
+  dsa,
   javascript,
   typescript,
   html,
   css,
   reactjs,
-  redux,
-  tailwind,
   nodejs,
   mongodb,
   git,
-  figma,
   docker,
-  meta,
-  starbucks,
-  tesla,
-  shopify,
-  carrent,
-  jobit,
-  tripguide,
-  threejs, aiml, dsa,
-  c, cpp, vuejs, sass, expressjs, mysql, phaserjs, babylonjs, construct3, heroku, solidity, web3js, bootstrap, materialui, leetcode, codeforces
-  , tcs, growpartner, resume, hastebin, social, blockchain
+  cpp,
+  vuejs,
+  sass,
+  mysql,
+  phaserjs,
+  web3js,
+  tcs,
+  qode,
+  growpartner,
+  hastebin,
+  social,
+  blockchain,
 } from "../assets";
 
 export const navLinks: TNavLink[] = [
@@ -49,24 +51,28 @@ export const navLinks: TNavLink[] = [
     id: "project",
     title: "Project",
   },
+  {
+    id: "achievements",
+    title: "Credentials",
+  },
 ];
 
 const services: TService[] = [
+  {
+    title: "Backend, APIs & Data",
+    icon: backend,
+  },
   {
     title: "Full-Stack Web Development",
     icon: web,
   },
   {
+    title: "AI & LLM Engineering",
+    icon: aiml,
+  },
+  {
     title: "Competitive Programming & Algorithms",
     icon: dsa,
-  },
-  {
-    title: "Game Development & Interactive 3D",
-    icon: mobile,
-  },
-  {
-    title: "Artificial Intelligence & Machine Learning",
-    icon: backend,
   },
 ];
 
@@ -82,24 +88,87 @@ const technologies: TTechnology[] = [
   { name: "Node JS", icon: nodejs },
   { name: "MongoDB", icon: mongodb },
   { name: "MySQL", icon: mysql },
+  { name: "Docker", icon: docker },
   { name: "Phaser.js", icon: phaserjs },
   { name: "Git", icon: git },
   { name: "Web3.js", icon: web3js },
 ];
 
+const skillGroups: TSkillGroup[] = [
+  {
+    title: "Languages",
+    items: ["Python", "C++", "Java", "SQL", "JavaScript (ES6+)", "TypeScript"],
+  },
+  {
+    title: "Backend",
+    items: ["FastAPI", "Celery", "Node.js", "Express", "REST APIs", "GraphQL"],
+  },
+  {
+    title: "Data",
+    items: [
+      "PostgreSQL",
+      "Redis",
+      "KeyDB",
+      "Parquet",
+      "MongoDB",
+      "MySQL",
+      "pandas",
+      "NumPy",
+    ],
+  },
+  {
+    title: "Infrastructure",
+    items: ["GCP", "AWS", "Docker", "Nginx", "Linux server administration", "Git"],
+  },
+  {
+    title: "AI & ML",
+    items: [
+      "OpenAI, Claude & Gemini APIs",
+      "RAG",
+      "LangChain",
+      "Hugging Face",
+      "QLoRA",
+      "AI agents",
+      "MCP",
+      "PyTorch",
+    ],
+  },
+  {
+    title: "Frontend",
+    items: ["React", "Vue.js", "Next.js", "Redux", "WebGL"],
+  },
+];
+
 const experiences: TExperience[] = [
   {
-    title: "Product Engineer \n(Web Game Developer)",
-    companyName: "TCS",
+    title: "Software Engineer",
+    companyName: "Qode Advisors LLP · Mumbai",
+    icon: qode,
+    iconBg: "#151030",
+    date: "Apr 2026 - Present",
+    points: [
+      "Built QAP, the firm's client investment platform, end to end (frontend, backend, database and infrastructure): client onboarding, fund flows, a staff admin console and security hardening.",
+      "Designed and own the backend services and APIs behind the firm's quant strategy platform, used by the research team to run backtests.",
+      "Migrated the platform off another team's PostgreSQL onto its own instance using WAL replication, moving reads first and then writes, with no downtime.",
+      "Built a CLI tool researchers use to back up 6–7 TB of datasets, too large for automated sync, to S3-compatible storage, with job tracking and restore.",
+      "Own the client-facing portfolio dashboard (Next.js, PostgreSQL) serving 50+ clients across a ₹500+ crore ($60M+) book, plus a Redis-backed monitoring service and terminal UI for the execution desk.",
+      "Tech: Python, FastAPI, PostgreSQL, Redis, Celery, Vue.js, Next.js",
+    ],
+  },
+  {
+    title: "Full Stack Engineer",
+    companyName: "Tata Consultancy Services (TCS iON) · Pune",
     icon: tcs,
     iconBg: "#ffffff",
-    date: "Oct 2020 - Present",
+    date: "Oct 2023 - Apr 2026",
     points: [
-      "Created multiple e-learning platform games using Phaser.js and THREE.js for grades 6 to 8 to assess Bloom’s Taxonomy skills",
-      "Developed SDG 2 game focused on Sustainable Development Goals (SDGs)",
-      "Engineered an adapter module forin-game data management, seamlessly integrating SCORM online and utilizing IndexedDB for offline storage.",
-      "Built an award-winning tool that automates manual question generation from Adobe-exported SVG attributes, cutting process time by 99%.",
-      "Technologies used - Javascript, Phaser.js, THREE.js, Babylon.js, Construct3"
+      "Built and shipped 10+ production web applications across TCS iON's learning and assessment platform, reaching hundreds of thousands of students.",
+      "Built Node.js/Express services and REST APIs behind assessment delivery and learner data storage.",
+      "Designed reusable UI templates that cut new application setup time by 30% and were adopted across projects.",
+      "Built interactive e-learning games with Phaser.js and THREE.js for grades 6 to 8, plus an adapter for in-game data that syncs with SCORM online and falls back to IndexedDB offline.",
+      "Built a tool that generates assessment questions from Adobe-exported SVG attributes, cutting that manual work by 99%.",
+      "Mentored 3–5 junior developers and set the team's code review standards. Recognized with the Best Game Developer and Least Defect Rate awards.",
+      "Tech: React, Node.js, Express, JavaScript, WebGL, Phaser.js, THREE.js",
     ],
   },
   {
@@ -109,39 +178,78 @@ const experiences: TExperience[] = [
     iconBg: "#E6DEDD",
     date: "Sep 2021 - Nov 2021",
     points: [
-      "Crowd efficient up-gradation from PHP to VueJs that Enhanced Speed and User experience",
-      "Developed various landing pages, components, dashboards",
-      "Technologies used - VueJs, Vuex, SASS, JavaScript , Bootstrap, Apexcharts"
+      "Helped migrate the product's frontend from PHP to Vue.js, making it faster and easier to use.",
+      "Built landing pages, reusable components and dashboards.",
+      "Tech: Vue.js, Vuex, SASS, JavaScript, Bootstrap, ApexCharts",
     ],
   },
 ];
 
-const testimonials: TTestimonial[] = [
+const certifications: TCredential[] = [
   {
-    testimonial:
-      "I thought it was impossible to make a website as beautiful as our product, but Rick proved me wrong.",
-    name: "Sara Lee",
-    designation: "CFO",
-    company: "Acme Co",
-    image: "https://randomuser.me/api/portraits/women/4.jpg",
+    title: "AWS Certified Solutions Architect – Associate",
+    detail: "Amazon Web Services · Nov 2026 – Nov 2029",
+    link: "https://www.credly.com/badges/ffaf78bb-527a-4304-9231-f417299f3206",
+    linkLabel: "Verify",
   },
   {
-    testimonial:
-      "I've never met a web developer who truly cares about their clients' success like Rick does.",
-    name: "Chris Brown",
-    designation: "COO",
-    company: "DEF Corp",
-    image: "https://randomuser.me/api/portraits/men/5.jpg",
-  },
-  {
-    testimonial:
-      "After Rick optimized our website, our traffic increased by 50%. We can't thank them enough!",
-    name: "Lisa Wang",
-    designation: "CTO",
-    company: "456 Enterprises",
-    image: "https://randomuser.me/api/portraits/women/6.jpg",
+    title: "AI Engineer Core Track: LLM Engineering, RAG, QLoRA, Agents",
+    detail: "Udemy · Dec 2026",
+    link: "https://www.udemy.com/certificate/UC-f6b27c2a-a031-4a46-bc18-419768cbf77d/",
+    linkLabel: "Verify",
   },
 ];
+
+const achievements: TCredential[] = [
+  {
+    title: "TCS CodeVita Season 10",
+    detail: "Ranked 368 of 136,054",
+    link: "https://drive.google.com/file/d/18s-Rrz7-IJyjS4KTrGcorDqF4R7zGwyJ/view?usp=sharing",
+    linkLabel: "Result",
+  },
+  {
+    title: "TCS Global Competitive Coding Contest",
+    detail: "Ranked 99th · Feb 2024",
+  },
+  {
+    title: "Google Kick Start, Round G 2022",
+    detail: "Ranked 946 of 12,300+ (top 7.69%)",
+    link: "https://drive.google.com/file/d/1GdHtWIS6ElKuLJxQdi6zIyQJvXW1cMyX/view?usp=sharing",
+    linkLabel: "Result",
+  },
+  {
+    title: "LeetCode Knight",
+    detail: "Rating 1952 (top 3.2%)",
+    link: "https://leetcode.com/akash_ghadge/",
+    linkLabel: "Profile",
+  },
+  {
+    title: "Codeforces Specialist",
+    detail: "Max rating 1461",
+    link: "https://codeforces.com/profile/akashghadge",
+    linkLabel: "Profile",
+  },
+  {
+    title: "CodeChef 4★",
+    detail: "Max rating 1914",
+    link: "https://www.codechef.com/users/ashghadge",
+    linkLabel: "Profile",
+  },
+];
+
+const education: TEducation = {
+  school: "Government College of Engineering and Research, Avasari Khurd",
+  location: "Pune, Maharashtra",
+  degree: "Bachelor of Engineering in Computer Engineering",
+  date: "Aug 2019 – May 2023",
+  points: [
+    "CGPA: 9 / 10",
+    "Honours in Artificial Intelligence",
+    "Ranked 1st of 79 in third year (TE)",
+  ],
+};
+
+const testimonials: TTestimonial[] = [];
 
 const projects: TProject[] = [
   {
@@ -164,27 +272,29 @@ const projects: TProject[] = [
     ],
     image: social,
     sourceCodeLink: "https://github.com/akashghadge/Social-Media-App",
+    liveLink: "https://social-media-app-sigma-dun.vercel.app",
   },
   {
     name: "E-CERTIFICATE SYSTEM [DAPP]",
     description:
-      "DApp for secure certificate verification using React, Solidity, and Ethereum. Features include MetaMask auth, certificate request and verification, chat, and search module smart contracts.",
+      "Certificate verification backed by the Ethereum blockchain, built with React, Solidity and Web3. Includes MetaMask wallet sign-in, certificate request and verification workflows, chat, and search, all as smart contracts.",
     tags: [
       {
         name: "solidity",
-        color: "white-text-gradient",
+        color: "orange-text-gradient",
       },
       {
         name: "react",
         color: "blue-text-gradient",
       },
       {
-        name: "ethereum",
-        color: "orange-text-gradient",
+        name: "web3",
+        color: "pink-text-gradient",
       },
     ],
     image: blockchain,
     sourceCodeLink: "https://github.com/akashghadge/Final-Year-Project-Blockchain",
+    liveLink: "https://blockchain-based-certification.onrender.com/",
   },
   {
     name: "HASTEBIN CLONE",
@@ -209,4 +319,14 @@ const projects: TProject[] = [
   },
 ];
 
-export { services, technologies, experiences, testimonials, projects };
+export {
+  services,
+  technologies,
+  skillGroups,
+  experiences,
+  certifications,
+  achievements,
+  education,
+  testimonials,
+  projects,
+};

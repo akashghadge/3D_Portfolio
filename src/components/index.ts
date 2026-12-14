@@ -1,10 +1,5 @@
 // @ts-nocheck
-import {
-  EarthCanvas,
-  BallCanvas,
-  ComputersCanvas,
-  StarsCanvas,
-} from "./canvas";
+import { EarthCanvas, StarsCanvas } from "./canvas";
 import Hero from "./sections/Hero";
 import Navbar from "./layout/Navbar";
 import About from "./sections/About";
@@ -13,6 +8,7 @@ import Experience from "./sections/Experience";
 import Works from "./sections/Works";
 import Feedbacks from "./sections/Feedbacks";
 import Contact from "./sections/Contact";
+import Achievements from "./sections/Achievements";
 import CanvasLoader from "./layout/Loader";
 
 export {
@@ -24,9 +20,8 @@ export {
   Works,
   Feedbacks,
   Contact,
+  Achievements,
   CanvasLoader,
   EarthCanvas,
-  BallCanvas,
-  ComputersCanvas,
   StarsCanvas,
 };

@@ -35,6 +35,8 @@ type TConfig = {
     experience: TSection;
     feedbacks: TSection;
     works: Required<TSection>;
+    tech: TSection;
+    achievements: TSection;
   };
 };
 
@@ -42,11 +44,15 @@ export const config: TConfig = {
   html: {
     title: "Akash Ghadge — 3D Portfolio",
     fullName: "Akash Ghadge",
-    email: "asghadge9@mail.com",
+    email: "asghadge9@gmail.com",
   },
   hero: {
     name: "Akash Ghadge",
-    p: ["Product Engineer @TCS GAMELab", "Codeforces Specialist | LeetCode Knight (Top 3.4%)", "MERN Stack Developer | Game Developer"],
+    p: [
+      "Software Engineer @ Qode Advisors",
+      "Backend, Data & Full-Stack | AWS Certified",
+      "LeetCode Knight (Top 3.2%) | Codeforces Specialist",
+    ],
   },
   contact: {
     p: "Get in touch",
@@ -67,7 +73,7 @@ export const config: TConfig = {
     about: {
       p: "Introduction",
       h2: "Overview.",
-      content: `I am Akash Ghadge, an award-winning Systems Engineer at TCS iON GAMELab with a strong foundation in Computer Engineering (9 CGPA) and top competitive programming credentials—including LeetCode Knight (top 3.4%), Codeforces Specialist, and over 1500 solved DSA problems—which demonstrate my exceptional problem-solving skills and algorithmic expertise. With over a year of experience in full-stack development using React, Node.js, Express, and MongoDB, and hands-on work on immersive e-learning games built with Phaser.js, THREE.js, and Babylon.js, I have successfully delivered scalable, high-performance applications and optimized development workflows by 30% through reusable templates.`,
+      content: `I'm Akash Ghadge, a software engineer who builds products end to end, from the database and APIs to the screens clients use. At Qode Advisors I own the firm's platforms end to end, from infrastructure and databases to backend services and the frontend. Before that I spent two and a half years at TCS shipping 10+ production web apps for TCS iON's learning and assessment platform, used by hundreds of thousands of students. I'm an AWS Certified Solutions Architect, a LeetCode Knight (top 3.2%) and Codeforces Specialist, and I graduated in Computer Engineering with a 9 CGPA and Honours in AI.`,
     },
     experience: {
       p: "What I have done so far",
@@ -80,11 +86,15 @@ export const config: TConfig = {
     works: {
       p: "My work",
       h2: "Projects.",
-      content: `Following projects showcases my skills and experience through
-    real-world examples of my work. Each project is briefly described with
-    links to code repositories and live demos in it. It reflects my
-    ability to solve complex problems, work with different technologies,
-    and manage projects effectively.`,
+      content: `A few projects I've built outside work. Each card links to the source code, and to a live demo where one is running.`,
+    },
+    tech: {
+      p: "What I work with",
+      h2: "Skills.",
+    },
+    achievements: {
+      p: "Credentials",
+      h2: "Certifications & Education.",
     },
   },
 };

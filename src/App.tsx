@@ -2,9 +2,9 @@ import { BrowserRouter } from "react-router-dom";
 
 import {
   About,
+  Achievements,
   Contact,
   Experience,
-  Feedbacks,
   Hero,
   Navbar,
   Tech,
@@ -13,6 +13,7 @@ import {
 } from "./components";
 import { useEffect } from "react";
 import { config } from "./constants/config";
+import { InView } from "./components/atoms/InView";
 
 const App = () => {
   useEffect(() => {
@@ -24,19 +25,21 @@ const App = () => {
   return (
     <BrowserRouter>
       <div className="bg-primary relative z-0">
-        <div className="bg-hero-pattern bg-cover bg-center bg-no-repeat">
-          <Navbar />
+        <Navbar />
+        <div className="hero-bg">
           <Hero />
         </div>
         <About />
         <div className="relative z-0">
           <Contact />
-          <StarsCanvas />
+          <InView className="absolute inset-0 z-[-1]">
+            <StarsCanvas />
+          </InView>
         </div>
         <Experience />
         <Tech />
         <Works />
-        {/* <Feedbacks /> */}
+        <Achievements />
       </div>
     </BrowserRouter>
   );
