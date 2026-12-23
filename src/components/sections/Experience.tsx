@@ -12,6 +12,19 @@ import { Header } from "../atoms/Header";
 import { TExperience } from "../../types";
 import { config } from "../../constants/config";
 
+const PointList: React.FC<{ points: string[] }> = ({ points }) => (
+  <ul className="ml-5 mt-3 list-disc space-y-2">
+    {points.map((point) => (
+      <li
+        key={point}
+        className="text-white-100 pl-1 text-[14px] tracking-wider"
+      >
+        {point}
+      </li>
+    ))}
+  </ul>
+);
+
 const ExperienceCard: React.FC<TExperience> = (experience) => {
   return (
     <VerticalTimelineElement
@@ -42,16 +55,16 @@ const ExperienceCard: React.FC<TExperience> = (experience) => {
         </p>
       </div>
 
-      <ul className="ml-5 mt-5 list-disc space-y-2">
-        {experience.points.map((point, index) => (
-          <li
-            key={`experience-point-${index}`}
-            className="text-white-100 pl-1 text-[14px] tracking-wider"
-          >
-            {point}
-          </li>
-        ))}
-      </ul>
+      {experience.groups?.map((group) => (
+        <div key={group.title} className="mt-5">
+          <h4 className="text-[16px] font-semibold text-white">
+            {group.title}
+          </h4>
+          <PointList points={group.points} />
+        </div>
+      ))}
+
+      <PointList points={experience.points} />
     </VerticalTimelineElement>
   );
 };

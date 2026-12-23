@@ -162,15 +162,27 @@ const experiences: TExperience[] = [
     icon: tcs,
     iconBg: "#ffffff",
     date: "Oct 2023 - Apr 2026",
+    groups: [
+      {
+        title: "Generative AI",
+        points: [
+          "Built and shipped a generative AI tool that helps subject experts create assessment questions from their own approved content, cutting down their manual work.",
+          "Worked on it end to end, from document search and answer quality checks to deployment and monitoring in production.",
+        ],
+      },
+      {
+        title: "Product Engineering",
+        points: [
+          "Built and shipped 10+ production web applications across TCS iON's learning and assessment platform, reaching hundreds of thousands of students.",
+          "Built Node.js/Express services and REST APIs behind assessment delivery and learner data storage.",
+          "Designed reusable UI templates that cut new application setup time by 30% and were adopted across projects.",
+          "Built interactive e-learning games with Phaser.js and THREE.js for grades 6 to 8, plus an adapter for in-game data that syncs with SCORM online and falls back to IndexedDB offline.",
+          "Built a tool that generates assessment questions from Adobe-exported SVG attributes, cutting that manual work by 99%.",
+          "Mentored 3–5 junior developers and set the team's code review standards. Recognized with the Best Game Developer, Best Buddy Reviewer and Least Defect Rate awards.",
+        ],
+      },
+    ],
     points: [
-      "Built and shipped 10+ production web applications across TCS iON's learning and assessment platform, reaching hundreds of thousands of students.",
-      "Built and shipped a generative AI tool that helps subject experts create assessment questions from their own approved content, cutting down their manual work.",
-      "Worked on it end to end, from document search and answer quality checks to deployment and monitoring in production.",
-      "Built Node.js/Express services and REST APIs behind assessment delivery and learner data storage.",
-      "Designed reusable UI templates that cut new application setup time by 30% and were adopted across projects.",
-      "Built interactive e-learning games with Phaser.js and THREE.js for grades 6 to 8, plus an adapter for in-game data that syncs with SCORM online and falls back to IndexedDB offline.",
-      "Built a tool that generates assessment questions from Adobe-exported SVG attributes, cutting that manual work by 99%.",
-      "Mentored 3–5 junior developers and set the team's code review standards. Recognized with the Best Game Developer, Best Buddy Reviewer and Least Defect Rate awards.",
       "Tech: Python, FastAPI, RAG, React, Node.js, Express, WebGL, Phaser.js, THREE.js",
     ],
   },

@@ -8,6 +8,8 @@ export type TExperience = {
   companyName: string;
   iconBg: string;
   date: string;
+  // Titled sets of points, shown above the plain points.
+  groups?: { title: string; points: string[] }[];
   points: string[];
 } & Required<Omit<TCommonProps, "name">>;
 
