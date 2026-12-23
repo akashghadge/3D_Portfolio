@@ -30,6 +30,7 @@ import growpartner from "./company/growpartner.jpg";
 import social from "./projects/social.webp";
 import hastebin from "./projects/hastebin.webp";
 import blockchain from "./projects/blockchain.webp";
+import agentPager from "./projects/agent-pager.webp";
 
 export {
   logo,
@@ -61,4 +62,5 @@ export {
   social,
   hastebin,
   blockchain,
+  agentPager,
 };

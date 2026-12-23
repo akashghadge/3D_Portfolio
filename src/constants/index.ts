@@ -36,6 +36,7 @@ import {
   hastebin,
   social,
   blockchain,
+  agentPager,
 } from "../assets";
 
 export const navLinks: TNavLink[] = [
@@ -156,19 +157,21 @@ const experiences: TExperience[] = [
     ],
   },
   {
-    title: "Full Stack Engineer",
-    companyName: "Tata Consultancy Services (TCS iON) · Pune",
+    title: "Product Development Engineer",
+    companyName: "Tata Consultancy Services (TCS iON) · Mumbai, Pune",
     icon: tcs,
     iconBg: "#ffffff",
     date: "Oct 2023 - Apr 2026",
     points: [
       "Built and shipped 10+ production web applications across TCS iON's learning and assessment platform, reaching hundreds of thousands of students.",
+      "Built and shipped a generative AI tool that helps subject experts create assessment questions from their own approved content, cutting down their manual work.",
+      "Worked on it end to end, from document search and answer quality checks to deployment and monitoring in production.",
       "Built Node.js/Express services and REST APIs behind assessment delivery and learner data storage.",
       "Designed reusable UI templates that cut new application setup time by 30% and were adopted across projects.",
       "Built interactive e-learning games with Phaser.js and THREE.js for grades 6 to 8, plus an adapter for in-game data that syncs with SCORM online and falls back to IndexedDB offline.",
       "Built a tool that generates assessment questions from Adobe-exported SVG attributes, cutting that manual work by 99%.",
-      "Mentored 3–5 junior developers and set the team's code review standards. Recognized with the Best Game Developer and Least Defect Rate awards.",
-      "Tech: React, Node.js, Express, JavaScript, WebGL, Phaser.js, THREE.js",
+      "Mentored 3–5 junior developers and set the team's code review standards. Recognized with the Best Game Developer, Best Buddy Reviewer and Least Defect Rate awards.",
+      "Tech: Python, FastAPI, RAG, React, Node.js, Express, WebGL, Phaser.js, THREE.js",
     ],
   },
   {
@@ -252,6 +255,28 @@ const education: TEducation = {
 const testimonials: TTestimonial[] = [];
 
 const projects: TProject[] = [
+  {
+    name: "Agent Pager",
+    description:
+      "An open-source Claude Code plugin for Windows. It shows every running AI agent session in one always-on-top window, alerts you when one finishes, fails or needs input, and lets you switch to it with one key. All session data stays on your machine.",
+    tags: [
+      {
+        name: "powershell",
+        color: "blue-text-gradient",
+      },
+      {
+        name: "wpf",
+        color: "pink-text-gradient",
+      },
+      {
+        name: "claude-code",
+        color: "orange-text-gradient",
+      },
+    ],
+    image: agentPager,
+    sourceCodeLink: "https://github.com/akashghadge/agent-pager",
+    liveLink: "https://agent-pager.akashghadge.com",
+  },
   {
     name: "Social Media App",
     description:
