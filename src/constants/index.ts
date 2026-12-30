@@ -309,7 +309,7 @@ const projects: TProject[] = [
     ],
     image: social,
     sourceCodeLink: "https://github.com/akashghadge/Social-Media-App",
-    liveLink: "https://social-media-app-sigma-dun.vercel.app",
+    liveLink: "https://social-media-app-8szj.onrender.com",
   },
   {
     name: "E-CERTIFICATE SYSTEM [DAPP]",
